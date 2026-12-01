@@ -1,0 +1,36 @@
+{
+  "repo": "HP-Pavilion-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "HP Pavilion AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Pavilion AMD (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "hp",
+    "pavilion"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/HP/Pavilion 畅游人/Aero Laptop 13-be0xxx",
+      "slug": "hp-pavilion-aero-13-efi",
+      "title_en": "HP Pavilion Aero 13 Ryzen",
+      "folder": "HP-Pavilion-Aero-13-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/HP/Pavilion 畅游人/Pavilion Laptop 15-cw1xxx",
+      "slug": "hp-laptop-15-cw1xxx-efi",
+      "title_en": "HP Pavilion Laptop 15-cw1xxx Ryzen",
+      "folder": "HP-Pavilion-Laptop-15-cw1xxx-Ryzen",
+      "version": "1.0.8"
+    }
+  ]
+}
