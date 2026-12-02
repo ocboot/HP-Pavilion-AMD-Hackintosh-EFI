@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **HP Pavilion Aero 13 Ryzen** — [EFI Download](https://github.com/ocboot/HP-Pavilion-AMD-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Aero-13-Ryzen-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-aero-13-efi/)
-- **HP Pavilion Laptop 15-cw1xxx Ryzen** — [EFI Download](https://github.com/ocboot/HP-Pavilion-AMD-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Laptop-15-cw1xxx-Ryzen-EFI.7z) · [Details](https://ocboot.com/hp-laptop-15-cw1xxx-efi/)
+- **HP Pavilion Aero 13 Ryzen** — [EFI Download](https://github.com/ocboot/HP-Pavilion-AMD-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Aero-13-Ryzen-EFI.7z) · [Details](https://ocboot.com/hp-pavilion-aero-13-hackintosh-efi/)
+- **HP Pavilion Laptop 15-cw1xxx Ryzen** — [EFI Download](https://github.com/ocboot/HP-Pavilion-AMD-Hackintosh-EFI/releases/download/latest/HP-Pavilion-Laptop-15-cw1xxx-Ryzen-EFI.7z) · [Details](https://ocboot.com/hp-laptop-15-cw1xxx-hackintosh-efi/)
 
 ## Installation Guide
 
